@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Runtime camera captures / events
+.doctor_frame.jpg
+.doctor_burst_event
+doctor_runtime.log
+*.log
+*.pid
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary and test artifacts
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Local/private recordings: do not place them in the repository
+recordings/
+screenshots/private/

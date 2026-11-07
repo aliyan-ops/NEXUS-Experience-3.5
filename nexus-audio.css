@@ -1,0 +1,10 @@
+/* Compact audio controls; intentionally separate from existing camera/UI styling. */
+.nexus-audio-box{display:inline-flex;align-items:center;gap:5px;position:relative;z-index:45;flex-shrink:0}
+.nexus-audio-toggle{cursor:pointer;border:1px solid #397ba7;border-radius:5px;min-height:31px;background:#0b2537;color:#b8dff7;padding:6px 10px;font:600 10px/1.3 'Segoe UI',Tahoma,sans-serif;letter-spacing:.45px;white-space:nowrap;box-shadow:inset 0 0 13px #3783b21b}
+.nexus-audio-toggle:hover,.nexus-audio-toggle:focus-visible{border-color:#75d9ff;color:white}
+.nexus-audio-toggle.sound-on{border-color:#39aeac;color:#8ef4e2;background:#0b2c31}
+.nexus-volume-wrap{width:49px;display:inline-flex;align-items:center;flex-shrink:0}
+#nexus-audio-volume{width:48px;min-width:0;max-width:48px;height:14px;accent-color:#63dfff;cursor:pointer}
+#nexus-audio-volume:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:1150px){.nexus-volume-wrap{display:none}.nexus-audio-toggle{font-size:9px;padding:6px}}
+@media(max-width:650px){.nexus-audio-toggle{font-size:9px;max-width:126px;white-space:normal;padding:4px 5px;min-height:30px}}
